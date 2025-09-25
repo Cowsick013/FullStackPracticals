@@ -8,8 +8,17 @@
   },
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "express": "^5.1.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cowsick013/FullStackPracticals.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/Cowsick013/FullStackPracticals/issues"
+  },
+  "homepage": "https://github.com/Cowsick013/FullStackPracticals#readme",
+  "description": ""
 }
